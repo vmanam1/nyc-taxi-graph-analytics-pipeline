@@ -1,0 +1,26 @@
+neo4j:
+  name: taxi-neo4j
+  edition: community
+  passwordFromSecret: neo4j-auth
+
+volumes:
+  data:
+    mode: defaultStorageClass
+
+plugins:
+  - graph-data-science
+
+config:
+  dbms.security.procedures.unrestricted: "gds.*"
+  server.memory.heap.initial_size: 512m
+  server.memory.heap.max_size: 1G
+  server.memory.pagecache.size: 512m
+
+resources:
+  requests:
+    cpu: 500m
+    memory: 1Gi
+  limits:
+    cpu: "1"
+    memory: 2Gi
+
