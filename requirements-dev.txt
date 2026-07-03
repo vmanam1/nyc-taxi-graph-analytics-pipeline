@@ -1,0 +1,6 @@
+-r phase1/requirements.txt
+-r phase2/requirements.txt
+pytest>=8.3,<9
+ruff>=0.9,<1
+PyYAML>=6,<7
+
